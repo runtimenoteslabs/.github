@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <img alt="Runtime Notes" src="https://raw.githubusercontent.com/runtimenoteslabs/.github/main/profile/banner-light.png" width="100%">
+    <img alt="Runtime Notes" src="https://raw.githubusercontent.com/runtimenoteslabs/.github/main/profile/banner-night.jpg" width="100%">
   </picture>
 </p>
 
